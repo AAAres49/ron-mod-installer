@@ -1,0 +1,20 @@
+# 构建与运行产物
+dist/
+release/
+logs/
+data/
+下载/
+已安装/
+test-incoming/
+
+# 本地工具
+tools/
+
+# 内部笔记（不公开）
+宣传方案.md
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
+*.log
